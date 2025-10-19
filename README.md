@@ -1,0 +1,1 @@
+# how-to-resize-picture-in-guizero
